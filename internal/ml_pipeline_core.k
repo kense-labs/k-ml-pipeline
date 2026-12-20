@@ -1,4 +1,4 @@
-namespace core;
+namespace ml_pipeline_core;
 
 import std;
 
