@@ -1,6 +1,6 @@
 # k-ml-pipeline
 
-K1700 · 模型持久化流水线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1700 · 模型持久化流水线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 确定性机器学习模型流水线持久化编码与校验和生成器，校验阶段顺序（预处理→估计器）并防止重复估计器。
 
@@ -11,7 +11,7 @@ K1700 · 模型持久化流水线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_pipeline;`：
 
 ```sh
-k add kense-labs/k-ml-pipeline --version "^0.1.0"
+k add kense-labs/k-ml-pipeline --version "^0.1.1"
 k lock
 k audit
 ```
