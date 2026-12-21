@@ -11,7 +11,7 @@ struct PipelineArtifact {
     schema_version: i64  = 1,
 }
 
-fn pipeline_diagnostic(rc: i64) -> const u8[:] {
+inline fn pipeline_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid stage list or feature dim"; }
     if rc == 2 { return "invalid stage code (expect 1=scaler, 2=encoder, 3=estimator)"; }
@@ -19,7 +19,7 @@ fn pipeline_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // stage codes: 1=scaler, 2=encoder, 3=estimator (must appear exactly once and last)
-fn save_pipeline(stages: const i64[:], feature_dim: i64) -> PipelineArtifact {
+inline fn save_pipeline(stages: const i64[:], feature_dim: i64) -> PipelineArtifact {
     let n = stages.len;
     if n < 1 || n > 8 || feature_dim < 1 {
         return PipelineArtifact { ok: false, rc: 1, .. };
